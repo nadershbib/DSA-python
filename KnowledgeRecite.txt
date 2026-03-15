@@ -1,0 +1,7 @@
+*) what is a list ?
+
+*) difference between Array and list in python ? 
+
+*) the use of list comprehension. ( important to know ) 
+
+
