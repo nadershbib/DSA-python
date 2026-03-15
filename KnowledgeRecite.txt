@@ -3,5 +3,12 @@
 *) difference between Array and list in python ? 
 
 *) the use of list comprehension. ( important to know ) 
+-------------------------------------------------------------------------------------
+
+*) Sum from 1 to n formula + proof ( from Gauss). 
+
+--------------------------------------------------------------------------------------
+
+
 
 
