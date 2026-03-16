@@ -58,7 +58,8 @@ print(missing_Number([1,2,5,4,6],6))
 
 def missingg_num(arr,n):
     # sum including from 1 to n 
-    # total = n*(n+1) // 2      O(1) time
+    # O(1) time
+    total = n*(n+1) // 2      
     # sum excluding missing number      O(n) time
     actual = sum(arr)    
 
